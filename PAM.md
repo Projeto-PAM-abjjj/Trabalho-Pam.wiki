@@ -271,17 +271,17 @@ Por outro lado, aplicações que dependem exclusivamente de servidores podem apr
 
 # 6. IMPORTÂNCIA DE UMA BOA ARQUITETURA
 
-            Uma boa arquitetura é um dos principais fatores para garantir escalabilidade, desempenho, manutenção e evolução de uma aplicação mobile. Ela define como os componentes do aplicativo são organizados, como os dados circulam e como as diferentes partes do sistema se comunicam.
+Uma boa arquitetura é um dos principais fatores para garantir escalabilidade, desempenho, manutenção e evolução de uma aplicação mobile. Ela define como os componentes do aplicativo são organizados, como os dados circulam e como as diferentes partes do sistema se comunicam.
 
 ## 6.1. Importância para a escalabilidade
 
-            À medida que um aplicativo cresce, aumentam também a quantidade de funcionalidades, usuários, dados e desenvolvedores envolvidos no projeto. Uma arquitetura bem estruturada permite dividir o sistema em componentes ou camadas com responsabilidades bem definidas. Isso reduz o acoplamento e facilita a inclusão de novas funcionalidades sem comprometer as existentes.
+À medida que um aplicativo cresce, aumentam também a quantidade de funcionalidades, usuários, dados e desenvolvedores envolvidos no projeto. Uma arquitetura bem estruturada permite dividir o sistema em componentes ou camadas com responsabilidades bem definidas. Isso reduz o acoplamento e facilita a inclusão de novas funcionalidades sem comprometer as existentes.
 
 O Android Developers, por exemplo, destaca que uma arquitetura adequada contribui para criar aplicativos robustos, testáveis e fáceis de manter, além de oferecer práticas para que o projeto possa evoluir conforme suas necessidades.
 
 ## 6.2. Importância  para o desempenho
 
-            A arquitetura também influencia diretamente o desempenho de um aplicativo mobile. Uma estrutura inadequada pode fazer com que operações pesadas sejam executadas na interface, provocar processamento desnecessário, aumentar o consumo de memória e bateria ou causar travamentos e atrasos na interação.
+A arquitetura também influencia diretamente o desempenho de um aplicativo mobile. Uma estrutura inadequada pode fazer com que operações pesadas sejam executadas na interface, provocar processamento desnecessário, aumentar o consumo de memória e bateria ou causar travamentos e atrasos na interação.
 
 No Flutter, por exemplo, a documentação recomenda evitar operações custosas durante a construção da interface e realizar processamento pesado de forma assíncrona. Para uma experiência fluida a 60 Hz, o aplicativo precisa trabalhar com aproximadamente 16 ms por frame; em dispositivos de 120 Hz, esse intervalo cai para cerca de 8 ms.
  
