@@ -283,8 +283,8 @@ O JSON organiza os dados por meio de pares de chave e valor ("chave": valor). El
 Sua popularidade no desenvolvimento mobile se deve aos seguintes motivos:
 
 • Legibilidade: Possui uma estrutura limpa e intuitiva de fácil leitura e compreensão para os desenvolvedores;
- • Leveza e Desempenho: Comparado a formatos verbosos como o XML, o JSON representa as mesmas informações com uma quantidade menor de caracteres, reduzindo o consumo de dados móveis e acelerando o tempo de resposta;
- • Independência de Linguagem: Permite a interoperabilidade entre um servidor desenvolvido em C# ou Java e um aplicativo criado em Kotlin ou Swift.
+• Leveza e Desempenho: Comparado a formatos verbosos como o XML, o JSON representa as mesmas informações com uma quantidade menor de caracteres, reduzindo o consumo de dados móveis e acelerando o tempo de resposta;
+• Independência de Linguagem: Permite a interoperabilidade entre um servidor desenvolvido em C# ou Java e um aplicativo criado em Kotlin ou Swift.
 
 ### 3.3.3. XML e Outros Formatos
 
