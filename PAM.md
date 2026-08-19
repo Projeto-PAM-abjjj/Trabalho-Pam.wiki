@@ -248,8 +248,8 @@ A identificação do recurso a ser acessado é feita por meio de uma URL (Unifor
 
 As requisições e respostas possuem elementos fundamentais:
 
-• Headers: Informações adicionais que acompanham a mensagem. O 'Content-Type: application/json' indica que os dados estão formatados em JSON, enquanto o 'Authorization: Bearer TOKEN' envia a chave de autenticação do usuário.
-             • Body: O corpo da mensagem contendo as informações principais a serem cadastradas ou alteradas. Em uma requisição 'POST /usuarios', o Body pode conter dados estruturados como nome, e-mail e idade em formato JSON.
+* Headers: Informações adicionais que acompanham a mensagem. O 'Content-Type: application/json' indica que os dados estão formatados em JSON, enquanto o 'Authorization: Bearer TOKEN' envia a chave de autenticação do usuário.
+* Body: O corpo da mensagem contendo as informações principais a serem cadastradas ou alteradas. Em uma requisição 'POST /usuarios', o Body pode conter dados estruturados como nome, e-mail e idade em formato JSON.
 
 Após o processamento, o servidor retorna um código de status HTTP informando o resultado da operação. O
 
@@ -261,8 +261,8 @@ Um Web Service é uma solução de software desenvolvida para permitir a comunic
 
 Os principais padrões de Web Services utilizados no mercado são:
 
-• REST (Representational State Transfer): Padrão flexível que utiliza comandos padrão HTTP e trafega dados em formatos leves como JSON ou XML.
-• SOAP (Simple Object Access Protocol): Padrão rigoroso baseado em XML, com especificações estritas de contrato de serviço e mecanismos de segurança avançados.
+* REST (Representational State Transfer): Padrão flexível que utiliza comandos padrão HTTP e trafega dados em formatos leves como JSON ou XML.
+* SOAP (Simple Object Access Protocol): Padrão rigoroso baseado em XML, com especificações estritas de contrato de serviço e mecanismos de segurança avançados.
 
 ### 3.2.2. Diferença entre Web Service e API
 
@@ -332,10 +332,10 @@ Os bancos de dados utilizados em aplicações mobile podem ser divididos, de man
 O banco local fica armazenado no próprio dispositivo. Um exemplo é o SQLite, um banco de dados leve que pode ser utilizado em aplicativos mobile.
 
 Entre as principais vantagens do banco de dados local estão:
- • Acesso rápido aos dados;
- • Possibilidade de funcionamento offline;
- • Menor dependência de conexão com a internet;
- • Armazenamento diretamente no dispositivo.
+ * Acesso rápido aos dados;
+ * Possibilidade de funcionamento offline;
+ * Menor dependência de conexão com a internet;
+ * Armazenamento diretamente no dispositivo.
 
 Entretanto, como os dados ficam associados ao dispositivo, pode haver dificuldades para realizar a sincronização entre diferentes aparelhos.
 
@@ -344,10 +344,10 @@ Entretanto, como os dados ficam associados ao dispositivo, pode haver dificuldad
 No armazenamento em nuvem, os dados ficam em servidores acessíveis pela internet. Serviços como o Firebase oferecem recursos para armazenamento e sincronização de dados utilizados por aplicações.
 
 Entre as principais vantagens estão:
- • Sincronização entre dispositivos;
- • Possibilidade de acesso remoto;
- • Facilidade para trabalhar com múltiplos usuários;
- • Possibilidade de escalabilidade.
+ * Sincronização entre dispositivos;
+ * Possibilidade de acesso remoto;
+ * Facilidade para trabalhar com múltiplos usuários;
+ * Possibilidade de escalabilidade.
 
 Por outro lado, aplicações que dependem exclusivamente de servidores podem apresentar limitações quando o usuário está sem internet. Por isso, muitos aplicativos utilizam uma combinação entre armazenamento local e armazenamento em nuvem.
 
